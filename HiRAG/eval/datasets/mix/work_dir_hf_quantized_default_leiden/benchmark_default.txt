@@ -1,0 +1,14 @@
+
+            [95m
+            ==================================================
+            BENCHMARK REPORT: DEFAULT ENGINE
+            ==================================================
+            Time Taken:        21231.15 seconds
+            Peak RAM Added:    741.46 MB
+            Peak VRAM Added:   15841.64 MB
+            Energy Consumed:   1901.8707 Wh (Watts)
+            Carbon Emissions:  106.5789 gCO2eq
+            Total LLM Calls:   214
+            ==================================================
+            [0m
+            

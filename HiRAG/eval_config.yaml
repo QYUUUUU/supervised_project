@@ -1,0 +1,11 @@
+query_file: mix.jsonl
+output_dir: ./eval_local_out
+max_queries: 100
+judge_model: Qwen/Qwen2.5-0.5B-Instruct
+judge_max_new_tokens: 1024
+run_hirag: false
+hirag_mode: hi
+hirag_top_k: 5
+gt_judge_system: ''
+working_dirs: []
+result_files: []

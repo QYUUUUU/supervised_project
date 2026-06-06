@@ -1,0 +1,14 @@
+
+            [95m
+            ==================================================
+            BENCHMARK REPORT: KLLM ENGINE
+            ==================================================
+            Time Taken:        3185.50 seconds
+            Peak RAM Added:    517.08 MB
+            Peak VRAM Added:   23293.29 MB
+            Energy Consumed:   329.1762 Wh (Watts)
+            Carbon Emissions:  18.4467 gCO2eq
+            Total LLM Calls:   61
+            ==================================================
+            [0m
+            

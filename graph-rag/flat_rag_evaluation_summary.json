@@ -1,0 +1,2367 @@
+{
+    "metadata": {
+        "timestamp": "2026-06-05T11:23:28.811315",
+        "query_file": "mix.jsonl",
+        "total_queries_evaluated": 130
+    },
+    "systems": {
+        "knlp_rag": {
+            "summary": {
+                "answer_semantic_similarity": 0.6982708447254621,
+                "context_precision": 0.515762386413721,
+                "context_recall": 0.5325112792161795
+            },
+            "details": [
+                {
+                    "query_index": 0,
+                    "query": "What is the main objection Mary has to the poem \"The Witch of Atlas\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6844062805175781,
+                        "context_precision": 0.4739706516265869,
+                        "context_recall": 0.5290982723236084
+                    }
+                },
+                {
+                    "query_index": 1,
+                    "query": "Describe the transformation of the Witch of Atlas' mother.",
+                    "metrics": {
+                        "answer_similarity": 0.513981819152832,
+                        "context_precision": 0.4739706516265869,
+                        "context_recall": 0.5290982723236084
+                    }
+                },
+                {
+                    "query_index": 2,
+                    "query": "What is the significance of the Witch's cave and its surroundings?",
+                    "metrics": {
+                        "answer_similarity": 0.8145995140075684,
+                        "context_precision": 0.4414387345314026,
+                        "context_recall": 0.4848950207233429
+                    }
+                },
+                {
+                    "query_index": 3,
+                    "query": "What significant event involving Abd al-Muttalib and the Kaaba occurred, and how did it impact the religious landscape of the region?",
+                    "metrics": {
+                        "answer_similarity": 0.6976382732391357,
+                        "context_precision": 0.44544029235839844,
+                        "context_recall": 0.4253810942173004
+                    }
+                },
+                {
+                    "query_index": 4,
+                    "query": "What are the challenges associated with using the standard approach of maximizing the likelihood function in statistical inference?",
+                    "metrics": {
+                        "answer_similarity": 0.7051286101341248,
+                        "context_precision": 0.5446910858154297,
+                        "context_recall": 0.5407288074493408
+                    }
+                },
+                {
+                    "query_index": 5,
+                    "query": "What is the connection between Ashrita Shetty and the film Udhayam NH4?",
+                    "metrics": {
+                        "answer_similarity": 0.7818832397460938,
+                        "context_precision": 0.5479180812835693,
+                        "context_recall": 0.5257682800292969
+                    }
+                },
+                {
+                    "query_index": 6,
+                    "query": "How did Hans Zimmer's collaboration with Christopher Nolan on Interstellar influence the film's soundtrack?",
+                    "metrics": {
+                        "answer_similarity": 0.8552603721618652,
+                        "context_precision": 0.5040827989578247,
+                        "context_recall": 0.5193958282470703
+                    }
+                },
+                {
+                    "query_index": 7,
+                    "query": "How does environmental variability affect the reliance of artificial organisms on plasticity?",
+                    "metrics": {
+                        "answer_similarity": 0.6748840808868408,
+                        "context_precision": 0.5239506363868713,
+                        "context_recall": 0.6201765537261963
+                    }
+                },
+                {
+                    "query_index": 8,
+                    "query": "What role does coevolution play in the development of plasticity rules in embodied agents?",
+                    "metrics": {
+                        "answer_similarity": 0.6293625831604004,
+                        "context_precision": 0.5239506363868713,
+                        "context_recall": 0.6201765537261963
+                    }
+                },
+                {
+                    "query_index": 9,
+                    "query": "How do minor variations in the task or network parametrization affect the plasticity rules?",
+                    "metrics": {
+                        "answer_similarity": 0.41763943433761597,
+                        "context_precision": 0.5239506363868713,
+                        "context_recall": 0.6201765537261963
+                    }
+                },
+                {
+                    "query_index": 10,
+                    "query": "What was the reason behind the change in voice actors for Meg Griffin in Family Guy?",
+                    "metrics": {
+                        "answer_similarity": 0.7026311159133911,
+                        "context_precision": 0.5520246624946594,
+                        "context_recall": 0.5047005414962769
+                    }
+                },
+                {
+                    "query_index": 11,
+                    "query": "How did The Cleveland Show come into existence, and what was its premise?",
+                    "metrics": {
+                        "answer_similarity": 0.7731329202651978,
+                        "context_precision": 0.4691874384880066,
+                        "context_recall": 0.4646351933479309
+                    }
+                },
+                {
+                    "query_index": 12,
+                    "query": "What were the main reasons behind the controversies surrounding the 2014-15 Oman Professional League?",
+                    "metrics": {
+                        "answer_similarity": 0.8557521104812622,
+                        "context_precision": 0.47481319308280945,
+                        "context_recall": 0.4477055072784424
+                    }
+                },
+                {
+                    "query_index": 13,
+                    "query": "How did the 1981 Major League Baseball strike impact the season and the structure of the playoffs?",
+                    "metrics": {
+                        "answer_similarity": 0.8682453036308289,
+                        "context_precision": 0.48502349853515625,
+                        "context_recall": 0.4820097088813782
+                    }
+                },
+                {
+                    "query_index": 14,
+                    "query": "How does \"No Trees in the Street\" contribute to the genre of British kitchen sink realism?",
+                    "metrics": {
+                        "answer_similarity": 0.5533345937728882,
+                        "context_precision": 0.5642331838607788,
+                        "context_recall": 0.4880748689174652
+                    }
+                },
+                {
+                    "query_index": 15,
+                    "query": "How does the critical reception of \"No Trees in the Street\" reflect its strengths and weaknesses?",
+                    "metrics": {
+                        "answer_similarity": 0.6455163359642029,
+                        "context_precision": 0.5642331838607788,
+                        "context_recall": 0.4880748689174652
+                    }
+                },
+                {
+                    "query_index": 16,
+                    "query": "What challenges did J. Lee Thompson face in his career, and how did they affect his body of work?",
+                    "metrics": {
+                        "answer_similarity": 0.6501988768577576,
+                        "context_precision": 0.4935677945613861,
+                        "context_recall": 0.4674883484840393
+                    }
+                },
+                {
+                    "query_index": 17,
+                    "query": "What is the significance of studying puns in the context of human-computer interaction and machine translation?",
+                    "metrics": {
+                        "answer_similarity": 0.8198813199996948,
+                        "context_precision": 0.5544705390930176,
+                        "context_recall": 0.6504074335098267
+                    }
+                },
+                {
+                    "query_index": 18,
+                    "query": "How does the joint learning approach for pun detection and location differ from the traditional pipeline methods?",
+                    "metrics": {
+                        "answer_similarity": 0.8613431453704834,
+                        "context_precision": 0.5558575391769409,
+                        "context_recall": 0.6524136066436768
+                    }
+                },
+                {
+                    "query_index": 19,
+                    "query": "How does the proposed approach for joint pun detection and location compare to previous methods in terms of applicability and performance?",
+                    "metrics": {
+                        "answer_similarity": 0.6951502561569214,
+                        "context_precision": 0.5558575391769409,
+                        "context_recall": 0.6524136066436768
+                    }
+                },
+                {
+                    "query_index": 20,
+                    "query": "What is the primary challenge in numerically determining the nuclear liquid-gas transition from a gas of hadrons to a nuclear phase using conventional lattice QCD?",
+                    "metrics": {
+                        "answer_similarity": 0.6623755693435669,
+                        "context_precision": 0.4805769622325897,
+                        "context_recall": 0.5764861702919006
+                    }
+                },
+                {
+                    "query_index": 21,
+                    "query": "How is the sign problem addressed in the strong coupling limit of lattice QCD?",
+                    "metrics": {
+                        "answer_similarity": 0.5245987176895142,
+                        "context_precision": 0.5013679265975952,
+                        "context_recall": 0.575781524181366
+                    }
+                },
+                {
+                    "query_index": 22,
+                    "query": "What is the significance of the Spiel des Jahres award mentioned in several passages?",
+                    "metrics": {
+                        "answer_similarity": 0.7406787276268005,
+                        "context_precision": 0.4542064070701599,
+                        "context_recall": 0.45819973945617676
+                    }
+                },
+                {
+                    "query_index": 23,
+                    "query": "What is the unique feature of the game Clans that distinguishes it from other board games?",
+                    "metrics": {
+                        "answer_similarity": 0.685235857963562,
+                        "context_precision": 0.5181686878204346,
+                        "context_recall": 0.5614081025123596
+                    }
+                },
+                {
+                    "query_index": 24,
+                    "query": "How does the pie rule in board games help balance gameplay between two players?",
+                    "metrics": {
+                        "answer_similarity": 0.8035497665405273,
+                        "context_precision": 0.5181686878204346,
+                        "context_recall": 0.5614081025123596
+                    }
+                },
+                {
+                    "query_index": 25,
+                    "query": "What are some of Dana Blankstein-Cohen's contributions to film and television education in Israel?",
+                    "metrics": {
+                        "answer_similarity": 0.7662818431854248,
+                        "context_precision": 0.48549023270606995,
+                        "context_recall": 0.4530769884586334
+                    }
+                },
+                {
+                    "query_index": 26,
+                    "query": "What is the origin of the Billiken and how has it been used in modern times?",
+                    "metrics": {
+                        "answer_similarity": 0.6603310704231262,
+                        "context_precision": 0.47418221831321716,
+                        "context_recall": 0.4370966851711273
+                    }
+                },
+                {
+                    "query_index": 27,
+                    "query": "Who was Auguste Levêque, and what were his contributions to art?",
+                    "metrics": {
+                        "answer_similarity": 0.6422736048698425,
+                        "context_precision": 0.47600939869880676,
+                        "context_recall": 0.44217008352279663
+                    }
+                },
+                {
+                    "query_index": 28,
+                    "query": "What are the key areas of Wale Adebanwi's research, and how has his career evolved from journalism to academia?",
+                    "metrics": {
+                        "answer_similarity": 0.5682223439216614,
+                        "context_precision": 0.5174763798713684,
+                        "context_recall": 0.4891281723976135
+                    }
+                },
+                {
+                    "query_index": 29,
+                    "query": "What was Robert Day's transition like from working in the British film industry to directing in Hollywood, and what notable roles did he take on in his productions?",
+                    "metrics": {
+                        "answer_similarity": 0.5355516076087952,
+                        "context_precision": 0.5408939719200134,
+                        "context_recall": 0.4922872483730316
+                    }
+                },
+                {
+                    "query_index": 30,
+                    "query": "How does the system utilize linguistic, layout, and topical features in propaganda detection?",
+                    "metrics": {
+                        "answer_similarity": 0.6754483580589294,
+                        "context_precision": 0.5341478586196899,
+                        "context_recall": 0.660565197467804
+                    }
+                },
+                {
+                    "query_index": 31,
+                    "query": "What role do pre-trained embeddings from FastText and BERT play in the system's approach to propaganda detection?",
+                    "metrics": {
+                        "answer_similarity": 0.782720685005188,
+                        "context_precision": 0.5341478586196899,
+                        "context_recall": 0.660565197467804
+                    }
+                },
+                {
+                    "query_index": 32,
+                    "query": "How does the ensemble of classifiers (Logistic Regression, CNN, and BERT) function in the system's approach to sentence-level propaganda detection?",
+                    "metrics": {
+                        "answer_similarity": 0.6799092888832092,
+                        "context_precision": 0.5341478586196899,
+                        "context_recall": 0.660565197467804
+                    }
+                },
+                {
+                    "query_index": 33,
+                    "query": "How does the system handle the complexity of propaganda techniques in the FLC task?",
+                    "metrics": {
+                        "answer_similarity": 0.66016685962677,
+                        "context_precision": 0.5341478586196899,
+                        "context_recall": 0.660565197467804
+                    }
+                },
+                {
+                    "query_index": 34,
+                    "query": "How did Alex Cox's career trajectory change after the commercial failure of his film \"Walker\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6741207838058472,
+                        "context_precision": 0.56554114818573,
+                        "context_recall": 0.5078463554382324
+                    }
+                },
+                {
+                    "query_index": 35,
+                    "query": "What role did Humphrey de Bohun, 3rd Earl of Hereford, play in the opposition to King Edward I over the Confirmatio Cartarum?",
+                    "metrics": {
+                        "answer_similarity": 0.8206071853637695,
+                        "context_precision": 0.5139395594596863,
+                        "context_recall": 0.5572351217269897
+                    }
+                },
+                {
+                    "query_index": 36,
+                    "query": "What were the circumstances surrounding the death of Sir Henry de Bohun at the Battle of Bannockburn?",
+                    "metrics": {
+                        "answer_similarity": 0.85863196849823,
+                        "context_precision": 0.5139395594596863,
+                        "context_recall": 0.5572351217269897
+                    }
+                },
+                {
+                    "query_index": 37,
+                    "query": "What is the primary mechanism discussed in the text that leads to the two-stage Kondo screening in a system with two quantum dots (QDs) coupled to a superconducting (SC) lead?",
+                    "metrics": {
+                        "answer_similarity": 0.6353437900543213,
+                        "context_precision": 0.5164299607276917,
+                        "context_recall": 0.5530087947845459
+                    }
+                },
+                {
+                    "query_index": 38,
+                    "query": "What is the significance of the RKKY interaction in the context of the systems discussed in the text?",
+                    "metrics": {
+                        "answer_similarity": 0.713178277015686,
+                        "context_precision": 0.5164299011230469,
+                        "context_recall": 0.5530087947845459
+                    }
+                },
+                {
+                    "query_index": 39,
+                    "query": "What is the significance of Thomas Kennedy in the context of Scottish politics?",
+                    "metrics": {
+                        "answer_similarity": 0.5851507186889648,
+                        "context_precision": 0.4547748565673828,
+                        "context_recall": 0.42085903882980347
+                    }
+                },
+                {
+                    "query_index": 40,
+                    "query": "What is the connection between Tom Ford and the fashion industry?",
+                    "metrics": {
+                        "answer_similarity": 0.7720977067947388,
+                        "context_precision": 0.5017983913421631,
+                        "context_recall": 0.5006933212280273
+                    }
+                },
+                {
+                    "query_index": 41,
+                    "query": "How does the proposed method handle higher-order poles and their corresponding coefficients in nonlinear systems?",
+                    "metrics": {
+                        "answer_similarity": 0.8353831768035889,
+                        "context_precision": 0.5414775609970093,
+                        "context_recall": 0.6163346767425537
+                    }
+                },
+                {
+                    "query_index": 42,
+                    "query": "How does the proposed method compare to the fourth-order Runge-Kutta method in terms of computational efficiency?",
+                    "metrics": {
+                        "answer_similarity": 0.7655879855155945,
+                        "context_precision": 0.5414775609970093,
+                        "context_recall": 0.6163346767425537
+                    }
+                },
+                {
+                    "query_index": 43,
+                    "query": "Can the proposed method be applied to systems with unknown equations of motion?",
+                    "metrics": {
+                        "answer_similarity": 0.7912399768829346,
+                        "context_precision": 0.5414775609970093,
+                        "context_recall": 0.6163346767425537
+                    }
+                },
+                {
+                    "query_index": 44,
+                    "query": "What are the key components of the nonlinear response according to the proposed method?",
+                    "metrics": {
+                        "answer_similarity": 0.7639321088790894,
+                        "context_precision": 0.5414775609970093,
+                        "context_recall": 0.6163346767425537
+                    }
+                },
+                {
+                    "query_index": 45,
+                    "query": "What is the innovation in \"Transport of chitosan-DNA nanoparticles in human intestinal M-cell model versus normal intestinal enterocytes\" regarding gene delivery?",
+                    "metrics": {
+                        "answer_similarity": 0.8447855710983276,
+                        "context_precision": 0.5392026305198669,
+                        "context_recall": 0.7807339429855347
+                    }
+                },
+                {
+                    "query_index": 46,
+                    "query": "In the publication \"Dual-Sensitive Micellar Nanoparticles Regulate DNA Unpacking and Enhance Gene-Delivery Efficiency,\" what dual sensitivity is being referred to?",
+                    "metrics": {
+                        "answer_similarity": 0.7336976528167725,
+                        "context_precision": 0.5392026305198669,
+                        "context_recall": 0.7807339429855347
+                    }
+                },
+                {
+                    "query_index": 47,
+                    "query": "What is the historical context of the area around Koh Sotin District in Cambodia?",
+                    "metrics": {
+                        "answer_similarity": 0.6982152462005615,
+                        "context_precision": 0.49675339460372925,
+                        "context_recall": 0.4729199707508087
+                    }
+                },
+                {
+                    "query_index": 48,
+                    "query": "What is the demographic makeup of Pulaski High School in Wisconsin?",
+                    "metrics": {
+                        "answer_similarity": 0.6021705865859985,
+                        "context_precision": 0.5049377679824829,
+                        "context_recall": 0.4727385342121124
+                    }
+                },
+                {
+                    "query_index": 49,
+                    "query": "What is the programming focus of CIBX-FM in Fredericton, New Brunswick, Canada?",
+                    "metrics": {
+                        "answer_similarity": 0.6976649165153503,
+                        "context_precision": 0.4747784733772278,
+                        "context_recall": 0.4167526960372925
+                    }
+                },
+                {
+                    "query_index": 50,
+                    "query": "What role does Jomo Kenyatta play in the narrative of \"Weep Not, Child,\" and how does his character contribute to the novel's themes?",
+                    "metrics": {
+                        "answer_similarity": 0.7455508708953857,
+                        "context_precision": 0.5611374974250793,
+                        "context_recall": 0.6875790357589722
+                    }
+                },
+                {
+                    "query_index": 51,
+                    "query": "What are the key findings from the regression analysis regarding the types of questions that benefit from pre-training with cloze questions?",
+                    "metrics": {
+                        "answer_similarity": 0.7487834095954895,
+                        "context_precision": 0.5512596964836121,
+                        "context_recall": 0.6421210765838623
+                    }
+                },
+                {
+                    "query_index": 52,
+                    "query": "What role does fine-tuning play in the overall performance of the proposed QA system?",
+                    "metrics": {
+                        "answer_similarity": 0.7147113084793091,
+                        "context_precision": 0.5512596964836121,
+                        "context_recall": 0.6421210765838623
+                    }
+                },
+                {
+                    "query_index": 53,
+                    "query": "What were the key contributions of Sebastian Cabot to the exploration of the New World?",
+                    "metrics": {
+                        "answer_similarity": 0.6662588119506836,
+                        "context_precision": 0.472173810005188,
+                        "context_recall": 0.43814170360565186
+                    }
+                },
+                {
+                    "query_index": 54,
+                    "query": "How did Guilherme Marchi's consistency and dedication to bull riding contribute to his success in the sport?",
+                    "metrics": {
+                        "answer_similarity": 0.7880696654319763,
+                        "context_precision": 0.624299168586731,
+                        "context_recall": 0.48209068179130554
+                    }
+                },
+                {
+                    "query_index": 55,
+                    "query": "How did the Black Death impact the social and economic structures of Europe?",
+                    "metrics": {
+                        "answer_similarity": 0.6989058256149292,
+                        "context_precision": 0.49385136365890503,
+                        "context_recall": 0.49995890259742737
+                    }
+                },
+                {
+                    "query_index": 56,
+                    "query": "What were the key differences in the roles and responsibilities of Archibald Acheson, 4th Earl of Gosford, compared to his predecessors?",
+                    "metrics": {
+                        "answer_similarity": 0.6271527409553528,
+                        "context_precision": 0.5154464244842529,
+                        "context_recall": 0.5457302331924438
+                    }
+                },
+                {
+                    "query_index": 57,
+                    "query": "What is the economic significance of the Bluegrass Commerce Park in Jeffersontown, Kentucky?",
+                    "metrics": {
+                        "answer_similarity": 0.8469012975692749,
+                        "context_precision": 0.5298636555671692,
+                        "context_recall": 0.5780066251754761
+                    }
+                },
+                {
+                    "query_index": 58,
+                    "query": "How did the invention of the bag-in-box system revolutionize the packaging industry?",
+                    "metrics": {
+                        "answer_similarity": 0.7354735136032104,
+                        "context_precision": 0.493407279253006,
+                        "context_recall": 0.5378773808479309
+                    }
+                },
+                {
+                    "query_index": 59,
+                    "query": "What is the role of the bag-in-box system in the dispensing of sulfuric acid for lead-acid batteries?",
+                    "metrics": {
+                        "answer_similarity": 0.735590934753418,
+                        "context_precision": 0.5023275017738342,
+                        "context_recall": 0.5347718000411987
+                    }
+                },
+                {
+                    "query_index": 60,
+                    "query": "How are regional plans prepared and finalized under the Act?",
+                    "metrics": {
+                        "answer_similarity": 0.7886696457862854,
+                        "context_precision": 0.6150438189506531,
+                        "context_recall": 0.6941155791282654
+                    }
+                },
+                {
+                    "query_index": 61,
+                    "query": "What is the role of the Town and Country Development Authority established under the Act?",
+                    "metrics": {
+                        "answer_similarity": 0.8192379474639893,
+                        "context_precision": 0.4207966923713684,
+                        "context_recall": 0.4625936448574066
+                    }
+                },
+                {
+                    "query_index": 62,
+                    "query": "What was Gino Bartali's contribution to aiding Jews during World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.6841015815734863,
+                        "context_precision": 0.5345284938812256,
+                        "context_recall": 0.4808540940284729
+                    }
+                },
+                {
+                    "query_index": 63,
+                    "query": "What was the significance of Tiberius Coruncanius in the development of Roman law?",
+                    "metrics": {
+                        "answer_similarity": 0.5784550905227661,
+                        "context_precision": 0.4671928584575653,
+                        "context_recall": 0.4325323700904846
+                    }
+                },
+                {
+                    "query_index": 64,
+                    "query": "What were the circumstances surrounding the disappearance of Captain Mansell Richard James after World War I?",
+                    "metrics": {
+                        "answer_similarity": 0.543526291847229,
+                        "context_precision": 0.4640812277793884,
+                        "context_recall": 0.42979004979133606
+                    }
+                },
+                {
+                    "query_index": 65,
+                    "query": "What is a Pyrrhic victory, and can you provide an example from history?",
+                    "metrics": {
+                        "answer_similarity": 0.828858494758606,
+                        "context_precision": 0.566741406917572,
+                        "context_recall": 0.4779537618160248
+                    }
+                },
+                {
+                    "query_index": 66,
+                    "query": "What was the outcome of the Battle of María during the Peninsular War?",
+                    "metrics": {
+                        "answer_similarity": 0.6824951767921448,
+                        "context_precision": 0.4640812277793884,
+                        "context_recall": 0.42979004979133606
+                    }
+                },
+                {
+                    "query_index": 67,
+                    "query": "What is the origin of the name \"Cropper\" in Cropper, Kentucky?",
+                    "metrics": {
+                        "answer_similarity": 0.676866888999939,
+                        "context_precision": 0.6461768746376038,
+                        "context_recall": 0.5446890592575073
+                    }
+                },
+                {
+                    "query_index": 68,
+                    "query": "How did Lesley Selander's extensive experience as an assistant director contribute to his prolific career in directing Westerns and adventure movies?",
+                    "metrics": {
+                        "answer_similarity": 0.5842546820640564,
+                        "context_precision": 0.4348001778125763,
+                        "context_recall": 0.4019344449043274
+                    }
+                },
+                {
+                    "query_index": 69,
+                    "query": "What historical event does the film \"Folgore Division\" depict, and how is it significant in the context of World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.8350861072540283,
+                        "context_precision": 0.445869505405426,
+                        "context_recall": 0.4028204679489136
+                    }
+                },
+                {
+                    "query_index": 70,
+                    "query": "What are the implications of the Eastern Division in various sports leagues and military contexts?",
+                    "metrics": {
+                        "answer_similarity": 0.6671249270439148,
+                        "context_precision": 0.44325345754623413,
+                        "context_recall": 0.4842783510684967
+                    }
+                },
+                {
+                    "query_index": 71,
+                    "query": "What challenges did Lieutenant General Sir Dudley Russell face during World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.526655375957489,
+                        "context_precision": 0.45390474796295166,
+                        "context_recall": 0.40627869963645935
+                    }
+                },
+                {
+                    "query_index": 72,
+                    "query": "What role did Juan de Courten play in the Spanish military during the 18th century?",
+                    "metrics": {
+                        "answer_similarity": 0.6689944267272949,
+                        "context_precision": 0.47639530897140503,
+                        "context_recall": 0.442923367023468
+                    }
+                },
+                {
+                    "query_index": 73,
+                    "query": "How has Maximiliano Serrano's career evolved in Argentine professional football?",
+                    "metrics": {
+                        "answer_similarity": 0.5869207978248596,
+                        "context_precision": 0.6329928636550903,
+                        "context_recall": 0.4999508559703827
+                    }
+                },
+                {
+                    "query_index": 74,
+                    "query": "Why did Biltmore Records go out of business, and which artists' recordings did they rerelease?",
+                    "metrics": {
+                        "answer_similarity": 0.562829852104187,
+                        "context_precision": 0.5243464708328247,
+                        "context_recall": 0.4947279691696167
+                    }
+                },
+                {
+                    "query_index": 75,
+                    "query": "What is the mission of Equity Music Group, and which artists were signed to the label?",
+                    "metrics": {
+                        "answer_similarity": 0.6075254082679749,
+                        "context_precision": 0.4729241132736206,
+                        "context_recall": 0.4653932750225067
+                    }
+                },
+                {
+                    "query_index": 76,
+                    "query": "What is the primary task addressed in the scientific article?",
+                    "metrics": {
+                        "answer_similarity": 0.5597195625305176,
+                        "context_precision": 0.5595183968544006,
+                        "context_recall": 0.6063504219055176
+                    }
+                },
+                {
+                    "query_index": 77,
+                    "query": "How does the gated orthogonalization mechanism contribute to the model's performance?",
+                    "metrics": {
+                        "answer_similarity": 0.73821622133255,
+                        "context_precision": 0.4826153814792633,
+                        "context_recall": 0.5144272446632385
+                    }
+                },
+                {
+                    "query_index": 78,
+                    "query": "How does the model perform on multilingual datasets?",
+                    "metrics": {
+                        "answer_similarity": 0.6486408710479736,
+                        "context_precision": 0.5595183968544006,
+                        "context_recall": 0.6063504219055176
+                    }
+                },
+                {
+                    "query_index": 79,
+                    "query": "What is the significance of the film \"Group Portrait with a Lady\" in the context of German-French cinema?",
+                    "metrics": {
+                        "answer_similarity": 0.7416408658027649,
+                        "context_precision": 0.5229490995407104,
+                        "context_recall": 0.4835394322872162
+                    }
+                },
+                {
+                    "query_index": 80,
+                    "query": "What historical context led to the formation of the Yugoslav Olympic Committee and its evolution over time?",
+                    "metrics": {
+                        "answer_similarity": 0.8146939277648926,
+                        "context_precision": 0.4409553110599518,
+                        "context_recall": 0.4035402536392212
+                    }
+                },
+                {
+                    "query_index": 81,
+                    "query": "What is the primary focus of NPO 1 Extra's programming?",
+                    "metrics": {
+                        "answer_similarity": 0.6198063492774963,
+                        "context_precision": 0.5165509581565857,
+                        "context_recall": 0.4796096384525299
+                    }
+                },
+                {
+                    "query_index": 82,
+                    "query": "What were some of the significant achievements of the horse Charisma?",
+                    "metrics": {
+                        "answer_similarity": 0.6848940849304199,
+                        "context_precision": 0.49679070711135864,
+                        "context_recall": 0.43807482719421387
+                    }
+                },
+                {
+                    "query_index": 83,
+                    "query": "What role did John Ranelagh play in the establishment of Channel 4 in the UK?",
+                    "metrics": {
+                        "answer_similarity": 0.5180700421333313,
+                        "context_precision": 0.5214870572090149,
+                        "context_recall": 0.4841340482234955
+                    }
+                },
+                {
+                    "query_index": 84,
+                    "query": "How does the adsorption site affect the state of indeno[1,2-a]fluorene (5)?",
+                    "metrics": {
+                        "answer_similarity": 0.7558140754699707,
+                        "context_precision": 0.4855159521102905,
+                        "context_recall": 0.550214409828186
+                    }
+                },
+                {
+                    "query_index": 85,
+                    "query": "How did Ashanti's second album, \"Chapter II,\" perform commercially?",
+                    "metrics": {
+                        "answer_similarity": 0.7393583059310913,
+                        "context_precision": 0.5198348164558411,
+                        "context_recall": 0.5365047454833984
+                    }
+                },
+                {
+                    "query_index": 86,
+                    "query": "What are the key challenges addressed by the proposed human-AI loop approach in the context of event detection?",
+                    "metrics": {
+                        "answer_similarity": 0.8440402746200562,
+                        "context_precision": 0.5592319369316101,
+                        "context_recall": 0.6445839405059814
+                    }
+                },
+                {
+                    "query_index": 87,
+                    "query": "How does the unified probabilistic model contribute to the effectiveness of the human-AI loop approach?",
+                    "metrics": {
+                        "answer_similarity": 0.8136177062988281,
+                        "context_precision": 0.5592319369316101,
+                        "context_recall": 0.6445839405059814
+                    }
+                },
+                {
+                    "query_index": 88,
+                    "query": "What is the significance of the human-AI loop approach in the context of complex event detection tasks, such as using deep neural networks?",
+                    "metrics": {
+                        "answer_similarity": 0.8079873323440552,
+                        "context_precision": 0.5592319369316101,
+                        "context_recall": 0.6445839405059814
+                    }
+                },
+                {
+                    "query_index": 89,
+                    "query": "Who was Admiral Sir Guy Reginald Archer Gaunt and what were his notable achievements?",
+                    "metrics": {
+                        "answer_similarity": 0.7949050068855286,
+                        "context_precision": 0.564836859703064,
+                        "context_recall": 0.4654994010925293
+                    }
+                },
+                {
+                    "query_index": 90,
+                    "query": "What impact did Marie of Brabant, Countess of Savoy, have on the cultural and political landscape of Savoy?",
+                    "metrics": {
+                        "answer_similarity": 0.7596157789230347,
+                        "context_precision": 0.525029182434082,
+                        "context_recall": 0.5427442193031311
+                    }
+                },
+                {
+                    "query_index": 91,
+                    "query": "How do the Friends and EmotionPush datasets differ in terms of their characteristics?",
+                    "metrics": {
+                        "answer_similarity": 0.8186236619949341,
+                        "context_precision": 0.5608697533607483,
+                        "context_recall": 0.6414148211479187
+                    }
+                },
+                {
+                    "query_index": 92,
+                    "query": "How did the Goodies television series utilize innovative techniques in its production?",
+                    "metrics": {
+                        "answer_similarity": 0.6063998937606812,
+                        "context_precision": 0.5114501714706421,
+                        "context_recall": 0.4883333742618561
+                    }
+                },
+                {
+                    "query_index": 93,
+                    "query": "What is the primary goal of the study discussed in the article?",
+                    "metrics": {
+                        "answer_similarity": 0.6309699416160583,
+                        "context_precision": 0.5534233450889587,
+                        "context_recall": 0.6101551055908203
+                    }
+                },
+                {
+                    "query_index": 94,
+                    "query": "How does the proposed method perform in standard word-similarity and word-analogy tests compared to other methods?",
+                    "metrics": {
+                        "answer_similarity": 0.6680710315704346,
+                        "context_precision": 0.5534233450889587,
+                        "context_recall": 0.6101551055908203
+                    }
+                },
+                {
+                    "query_index": 95,
+                    "query": "What is the primary reason Miranda Hope decides to stay in Paris with Madame de Maisonrouge?",
+                    "metrics": {
+                        "answer_similarity": 0.6145861148834229,
+                        "context_precision": 0.5293625593185425,
+                        "context_recall": 0.5628166198730469
+                    }
+                },
+                {
+                    "query_index": 96,
+                    "query": "How does Miss Vane describe the position of woman in England?",
+                    "metrics": {
+                        "answer_similarity": 0.6057906150817871,
+                        "context_precision": 0.5557230114936829,
+                        "context_recall": 0.5625655055046082
+                    }
+                },
+                {
+                    "query_index": 97,
+                    "query": "How does Miss Vane's view of the aristocracy differ from Miranda Hope's?",
+                    "metrics": {
+                        "answer_similarity": 0.6590445041656494,
+                        "context_precision": 0.5557230114936829,
+                        "context_recall": 0.5625655055046082
+                    }
+                },
+                {
+                    "query_index": 98,
+                    "query": "How did the concept of British subjecthood develop historically?",
+                    "metrics": {
+                        "answer_similarity": 0.6985526084899902,
+                        "context_precision": 0.44141024351119995,
+                        "context_recall": 0.40189915895462036
+                    }
+                },
+                {
+                    "query_index": 99,
+                    "query": "What impact did the British Nationality and Status of Aliens Act 1914 have on British subject status?",
+                    "metrics": {
+                        "answer_similarity": 0.686246395111084,
+                        "context_precision": 0.5044222474098206,
+                        "context_recall": 0.5241371989250183
+                    }
+                },
+                {
+                    "query_index": 100,
+                    "query": "What is the etymology of the name Salamá, and what historical events shaped its development?",
+                    "metrics": {
+                        "answer_similarity": 0.6593894958496094,
+                        "context_precision": 0.5088285803794861,
+                        "context_recall": 0.5246272087097168
+                    }
+                },
+                {
+                    "query_index": 101,
+                    "query": "What is the significance of the Sanjiang Church in Wenzhou, China?",
+                    "metrics": {
+                        "answer_similarity": 0.7218477725982666,
+                        "context_precision": 0.5088286399841309,
+                        "context_recall": 0.5246272087097168
+                    }
+                },
+                {
+                    "query_index": 102,
+                    "query": "What was the significance of the Arms Crisis in Haughey's political career?",
+                    "metrics": {
+                        "answer_similarity": 0.8018100261688232,
+                        "context_precision": 0.5409281849861145,
+                        "context_recall": 0.5217111706733704
+                    }
+                },
+                {
+                    "query_index": 103,
+                    "query": "What was the outcome of the Arms Trial involving Charles Haughey and Neil Blaney?",
+                    "metrics": {
+                        "answer_similarity": 0.6649253368377686,
+                        "context_precision": 0.5030179619789124,
+                        "context_recall": 0.5283342599868774
+                    }
+                },
+                {
+                    "query_index": 104,
+                    "query": "How has the Southern California Edison (SCE) adapted to the deregulation of California's electricity market?",
+                    "metrics": {
+                        "answer_similarity": 0.6025755405426025,
+                        "context_precision": 0.47692421078681946,
+                        "context_recall": 0.43120697140693665
+                    }
+                },
+                {
+                    "query_index": 105,
+                    "query": "What is the significance of the Southern Maryland Electric Cooperative (SMECO) in the region's energy landscape?",
+                    "metrics": {
+                        "answer_similarity": 0.6242644786834717,
+                        "context_precision": 0.5427929162979126,
+                        "context_recall": 0.48583468794822693
+                    }
+                },
+                {
+                    "query_index": 106,
+                    "query": "How did Frederick Henry contribute to the arts and culture during his reign as Margrave of Brandenburg-Schwedt?",
+                    "metrics": {
+                        "answer_similarity": 0.7296936511993408,
+                        "context_precision": 0.5104901790618896,
+                        "context_recall": 0.5674750804901123
+                    }
+                },
+                {
+                    "query_index": 107,
+                    "query": "What role did mathematics and philosophy play in the life of Frederick Henry's daughter, Frederike, and how was this influenced by Leonhard Euler?",
+                    "metrics": {
+                        "answer_similarity": 0.7648987770080566,
+                        "context_precision": 0.5514834523200989,
+                        "context_recall": 0.5683543086051941
+                    }
+                },
+                {
+                    "query_index": 108,
+                    "query": "What is the primary objective of the study described in the article?",
+                    "metrics": {
+                        "answer_similarity": 0.4260294735431671,
+                        "context_precision": 0.5718945860862732,
+                        "context_recall": 0.6340124607086182
+                    }
+                },
+                {
+                    "query_index": 109,
+                    "query": "What are the four main contributions of the paper?",
+                    "metrics": {
+                        "answer_similarity": 0.6744589805603027,
+                        "context_precision": 0.5718945860862732,
+                        "context_recall": 0.6340124607086182
+                    }
+                },
+                {
+                    "query_index": 110,
+                    "query": "How does the study qualitatively analyze the language of different industries?",
+                    "metrics": {
+                        "answer_similarity": 0.7641602158546448,
+                        "context_precision": 0.5406408309936523,
+                        "context_recall": 0.6309854984283447
+                    }
+                },
+                {
+                    "query_index": 111,
+                    "query": "What is the outcome of the walling up of the closet?",
+                    "metrics": {
+                        "answer_similarity": 0.5358766317367554,
+                        "context_precision": 0.4832579791545868,
+                        "context_recall": 0.48558977246284485
+                    }
+                },
+                {
+                    "query_index": 112,
+                    "query": "How does the story reflect themes of trust and betrayal?",
+                    "metrics": {
+                        "answer_similarity": 0.704485297203064,
+                        "context_precision": 0.4768310785293579,
+                        "context_recall": 0.4918273687362671
+                    }
+                },
+                {
+                    "query_index": 113,
+                    "query": "What is the role of Rosalie in the story?",
+                    "metrics": {
+                        "answer_similarity": 0.6896536946296692,
+                        "context_precision": 0.4768310785293579,
+                        "context_recall": 0.4918273687362671
+                    }
+                },
+                {
+                    "query_index": 114,
+                    "query": "What themes are explored in the Indian Oriya film \"Indradhanura Chhai\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6828044652938843,
+                        "context_precision": 0.49780577421188354,
+                        "context_recall": 0.5077502131462097
+                    }
+                },
+                {
+                    "query_index": 115,
+                    "query": "How is the Turkic deity Kayra related to the concept of the \"Black King\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6110426783561707,
+                        "context_precision": 0.49806785583496094,
+                        "context_recall": 0.5080008506774902
+                    }
+                },
+                {
+                    "query_index": 116,
+                    "query": "How does the study address the potential conflict of interest due to funding from Ajinomoto Co., Inc.?",
+                    "metrics": {
+                        "answer_similarity": 0.5904494524002075,
+                        "context_precision": 0.5170677900314331,
+                        "context_recall": 0.5752731561660767
+                    }
+                },
+                {
+                    "query_index": 117,
+                    "query": "How do cells respond to essential AA deprivation according to the study?",
+                    "metrics": {
+                        "answer_similarity": 0.7263398170471191,
+                        "context_precision": 0.5134365558624268,
+                        "context_recall": 0.5703401565551758
+                    }
+                },
+                {
+                    "query_index": 118,
+                    "query": "How did George VI's role and public perception change during World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.5612310171127319,
+                        "context_precision": 0.4887732267379761,
+                        "context_recall": 0.45599591732025146
+                    }
+                },
+                {
+                    "query_index": 119,
+                    "query": "How did the relationship between King George VI and Lionel Logue develop in the film \"The King's Speech\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6392214298248291,
+                        "context_precision": 0.5478360056877136,
+                        "context_recall": 0.4859304428100586
+                    }
+                },
+                {
+                    "query_index": 120,
+                    "query": "What is the significance of Gold Hill, North Carolina in the context of gold mining history?",
+                    "metrics": {
+                        "answer_similarity": 0.7989330291748047,
+                        "context_precision": 0.5918046832084656,
+                        "context_recall": 0.4865341782569885
+                    }
+                },
+                {
+                    "query_index": 121,
+                    "query": "What is the structure of the state government in Nigeria, and how does it relate to the federal government?",
+                    "metrics": {
+                        "answer_similarity": 0.7395271062850952,
+                        "context_precision": 0.4870664179325104,
+                        "context_recall": 0.4709925055503845
+                    }
+                },
+                {
+                    "query_index": 122,
+                    "query": "What are the main features of Thirukkanur, Puducherry?",
+                    "metrics": {
+                        "answer_similarity": 0.7633872628211975,
+                        "context_precision": 0.4758906662464142,
+                        "context_recall": 0.447935551404953
+                    }
+                },
+                {
+                    "query_index": 123,
+                    "query": "How do communications satellites facilitate global communication?",
+                    "metrics": {
+                        "answer_similarity": 0.7391879558563232,
+                        "context_precision": 0.4769480228424072,
+                        "context_recall": 0.4602762758731842
+                    }
+                },
+                {
+                    "query_index": 124,
+                    "query": "What was the significance of ATS-6 in the history of satellite technology?",
+                    "metrics": {
+                        "answer_similarity": 0.6586262583732605,
+                        "context_precision": 0.4839569330215454,
+                        "context_recall": 0.4545513689517975
+                    }
+                },
+                {
+                    "query_index": 125,
+                    "query": "What is the impact of increasing the depth of the denoiser on the effectiveness of error mitigation?",
+                    "metrics": {
+                        "answer_similarity": 0.7976034879684448,
+                        "context_precision": 0.5212358832359314,
+                        "context_recall": 0.5924407839775085
+                    }
+                },
+                {
+                    "query_index": 126,
+                    "query": "How is the sampling overhead related to the sign problem in probabilistic error cancellation?",
+                    "metrics": {
+                        "answer_similarity": 0.7742710113525391,
+                        "context_precision": 0.5212358832359314,
+                        "context_recall": 0.5924407839775085
+                    }
+                },
+                {
+                    "query_index": 127,
+                    "query": "What are the limitations of the optimization procedure for the denoiser?",
+                    "metrics": {
+                        "answer_similarity": 0.821569561958313,
+                        "context_precision": 0.5212358832359314,
+                        "context_recall": 0.5924407839775085
+                    }
+                },
+                {
+                    "query_index": 128,
+                    "query": "How did Yusuf Islam's (Cat Stevens) religious conversion affect his music career?",
+                    "metrics": {
+                        "answer_similarity": 0.6728816032409668,
+                        "context_precision": 0.5004611611366272,
+                        "context_recall": 0.4561839997768402
+                    }
+                },
+                {
+                    "query_index": 129,
+                    "query": "What is the significance of Jolyon James's 'Robot Song' and his contributions to the Arena Theatre Company?",
+                    "metrics": {
+                        "answer_similarity": 0.6766359210014343,
+                        "context_precision": 0.4649786651134491,
+                        "context_recall": 0.4599187970161438
+                    }
+                }
+            ]
+        },
+        "kllm_rag": {
+            "summary": {
+                "answer_semantic_similarity": 0.6996348193058601,
+                "context_precision": 0.5225696749412096,
+                "context_recall": 0.543085794036205
+            },
+            "details": [
+                {
+                    "query_index": 0,
+                    "query": "What is the main objection Mary has to the poem \"The Witch of Atlas\"?",
+                    "metrics": {
+                        "answer_similarity": 0.5318560004234314,
+                        "context_precision": 0.4892166554927826,
+                        "context_recall": 0.5402588248252869
+                    }
+                },
+                {
+                    "query_index": 1,
+                    "query": "Describe the transformation of the Witch of Atlas' mother.",
+                    "metrics": {
+                        "answer_similarity": 0.5154626369476318,
+                        "context_precision": 0.4892166554927826,
+                        "context_recall": 0.5402588248252869
+                    }
+                },
+                {
+                    "query_index": 2,
+                    "query": "What is the significance of the Witch's cave and its surroundings?",
+                    "metrics": {
+                        "answer_similarity": 0.7704247236251831,
+                        "context_precision": 0.4769730269908905,
+                        "context_recall": 0.5407558083534241
+                    }
+                },
+                {
+                    "query_index": 3,
+                    "query": "What significant event involving Abd al-Muttalib and the Kaaba occurred, and how did it impact the religious landscape of the region?",
+                    "metrics": {
+                        "answer_similarity": 0.6550438404083252,
+                        "context_precision": 0.4293283224105835,
+                        "context_recall": 0.41243553161621094
+                    }
+                },
+                {
+                    "query_index": 4,
+                    "query": "What are the challenges associated with using the standard approach of maximizing the likelihood function in statistical inference?",
+                    "metrics": {
+                        "answer_similarity": 0.7931291460990906,
+                        "context_precision": 0.5658889412879944,
+                        "context_recall": 0.5326518416404724
+                    }
+                },
+                {
+                    "query_index": 5,
+                    "query": "What is the connection between Ashrita Shetty and the film Udhayam NH4?",
+                    "metrics": {
+                        "answer_similarity": 0.7953076362609863,
+                        "context_precision": 0.5090596079826355,
+                        "context_recall": 0.5332034826278687
+                    }
+                },
+                {
+                    "query_index": 6,
+                    "query": "How did Hans Zimmer's collaboration with Christopher Nolan on Interstellar influence the film's soundtrack?",
+                    "metrics": {
+                        "answer_similarity": 0.8640600442886353,
+                        "context_precision": 0.5090596079826355,
+                        "context_recall": 0.5332034826278687
+                    }
+                },
+                {
+                    "query_index": 7,
+                    "query": "How does environmental variability affect the reliance of artificial organisms on plasticity?",
+                    "metrics": {
+                        "answer_similarity": 0.7812173366546631,
+                        "context_precision": 0.5351873636245728,
+                        "context_recall": 0.6214066743850708
+                    }
+                },
+                {
+                    "query_index": 8,
+                    "query": "What role does coevolution play in the development of plasticity rules in embodied agents?",
+                    "metrics": {
+                        "answer_similarity": 0.7376221418380737,
+                        "context_precision": 0.5351873636245728,
+                        "context_recall": 0.6214066743850708
+                    }
+                },
+                {
+                    "query_index": 9,
+                    "query": "How do minor variations in the task or network parametrization affect the plasticity rules?",
+                    "metrics": {
+                        "answer_similarity": 0.7686008214950562,
+                        "context_precision": 0.5351873636245728,
+                        "context_recall": 0.6214066743850708
+                    }
+                },
+                {
+                    "query_index": 10,
+                    "query": "What was the reason behind the change in voice actors for Meg Griffin in Family Guy?",
+                    "metrics": {
+                        "answer_similarity": 0.8015440106391907,
+                        "context_precision": 0.5766513347625732,
+                        "context_recall": 0.5059894919395447
+                    }
+                },
+                {
+                    "query_index": 11,
+                    "query": "How did The Cleveland Show come into existence, and what was its premise?",
+                    "metrics": {
+                        "answer_similarity": 0.7908565402030945,
+                        "context_precision": 0.6843220591545105,
+                        "context_recall": 0.4969891905784607
+                    }
+                },
+                {
+                    "query_index": 12,
+                    "query": "What were the main reasons behind the controversies surrounding the 2014-15 Oman Professional League?",
+                    "metrics": {
+                        "answer_similarity": 0.8572953343391418,
+                        "context_precision": 0.47518426179885864,
+                        "context_recall": 0.4481048285961151
+                    }
+                },
+                {
+                    "query_index": 13,
+                    "query": "How did the 1981 Major League Baseball strike impact the season and the structure of the playoffs?",
+                    "metrics": {
+                        "answer_similarity": 0.8867482542991638,
+                        "context_precision": 0.5166138410568237,
+                        "context_recall": 0.4866158962249756
+                    }
+                },
+                {
+                    "query_index": 14,
+                    "query": "How does \"No Trees in the Street\" contribute to the genre of British kitchen sink realism?",
+                    "metrics": {
+                        "answer_similarity": 0.7195405960083008,
+                        "context_precision": 0.5070237517356873,
+                        "context_recall": 0.5104533433914185
+                    }
+                },
+                {
+                    "query_index": 15,
+                    "query": "How does the critical reception of \"No Trees in the Street\" reflect its strengths and weaknesses?",
+                    "metrics": {
+                        "answer_similarity": 0.6461915373802185,
+                        "context_precision": 0.5070237517356873,
+                        "context_recall": 0.5104533433914185
+                    }
+                },
+                {
+                    "query_index": 16,
+                    "query": "What challenges did J. Lee Thompson face in his career, and how did they affect his body of work?",
+                    "metrics": {
+                        "answer_similarity": 0.5974055528640747,
+                        "context_precision": 0.45352184772491455,
+                        "context_recall": 0.4475945234298706
+                    }
+                },
+                {
+                    "query_index": 17,
+                    "query": "What is the significance of studying puns in the context of human-computer interaction and machine translation?",
+                    "metrics": {
+                        "answer_similarity": 0.8226556181907654,
+                        "context_precision": 0.5595257878303528,
+                        "context_recall": 0.6523699164390564
+                    }
+                },
+                {
+                    "query_index": 18,
+                    "query": "How does the joint learning approach for pun detection and location differ from the traditional pipeline methods?",
+                    "metrics": {
+                        "answer_similarity": 0.8653359413146973,
+                        "context_precision": 0.5349910259246826,
+                        "context_recall": 0.6522786617279053
+                    }
+                },
+                {
+                    "query_index": 19,
+                    "query": "How does the proposed approach for joint pun detection and location compare to previous methods in terms of applicability and performance?",
+                    "metrics": {
+                        "answer_similarity": 0.6651429533958435,
+                        "context_precision": 0.5349910259246826,
+                        "context_recall": 0.6522786617279053
+                    }
+                },
+                {
+                    "query_index": 20,
+                    "query": "What is the primary challenge in numerically determining the nuclear liquid-gas transition from a gas of hadrons to a nuclear phase using conventional lattice QCD?",
+                    "metrics": {
+                        "answer_similarity": 0.5996029376983643,
+                        "context_precision": 0.5291855931282043,
+                        "context_recall": 0.5895121097564697
+                    }
+                },
+                {
+                    "query_index": 21,
+                    "query": "How is the sign problem addressed in the strong coupling limit of lattice QCD?",
+                    "metrics": {
+                        "answer_similarity": 0.6042519807815552,
+                        "context_precision": 0.5291855931282043,
+                        "context_recall": 0.5895121097564697
+                    }
+                },
+                {
+                    "query_index": 22,
+                    "query": "What is the significance of the Spiel des Jahres award mentioned in several passages?",
+                    "metrics": {
+                        "answer_similarity": 0.6589705944061279,
+                        "context_precision": 0.455191969871521,
+                        "context_recall": 0.4315659999847412
+                    }
+                },
+                {
+                    "query_index": 23,
+                    "query": "What is the unique feature of the game Clans that distinguishes it from other board games?",
+                    "metrics": {
+                        "answer_similarity": 0.6014478802680969,
+                        "context_precision": 0.5269840359687805,
+                        "context_recall": 0.5598956346511841
+                    }
+                },
+                {
+                    "query_index": 24,
+                    "query": "How does the pie rule in board games help balance gameplay between two players?",
+                    "metrics": {
+                        "answer_similarity": 0.7317651510238647,
+                        "context_precision": 0.5185632109642029,
+                        "context_recall": 0.5610222220420837
+                    }
+                },
+                {
+                    "query_index": 25,
+                    "query": "What are some of Dana Blankstein-Cohen's contributions to film and television education in Israel?",
+                    "metrics": {
+                        "answer_similarity": 0.6140329837799072,
+                        "context_precision": 0.4780111610889435,
+                        "context_recall": 0.4599086344242096
+                    }
+                },
+                {
+                    "query_index": 26,
+                    "query": "What is the origin of the Billiken and how has it been used in modern times?",
+                    "metrics": {
+                        "answer_similarity": 0.8631711602210999,
+                        "context_precision": 0.5142743587493896,
+                        "context_recall": 0.48677700757980347
+                    }
+                },
+                {
+                    "query_index": 27,
+                    "query": "Who was Auguste Levêque, and what were his contributions to art?",
+                    "metrics": {
+                        "answer_similarity": 0.7270145416259766,
+                        "context_precision": 0.5142743587493896,
+                        "context_recall": 0.48677700757980347
+                    }
+                },
+                {
+                    "query_index": 28,
+                    "query": "What are the key areas of Wale Adebanwi's research, and how has his career evolved from journalism to academia?",
+                    "metrics": {
+                        "answer_similarity": 0.7676199674606323,
+                        "context_precision": 0.4670461118221283,
+                        "context_recall": 0.4678491950035095
+                    }
+                },
+                {
+                    "query_index": 29,
+                    "query": "What was Robert Day's transition like from working in the British film industry to directing in Hollywood, and what notable roles did he take on in his productions?",
+                    "metrics": {
+                        "answer_similarity": 0.6638136506080627,
+                        "context_precision": 0.5914509296417236,
+                        "context_recall": 0.4846652150154114
+                    }
+                },
+                {
+                    "query_index": 30,
+                    "query": "How does the system utilize linguistic, layout, and topical features in propaganda detection?",
+                    "metrics": {
+                        "answer_similarity": 0.7340670228004456,
+                        "context_precision": 0.5516349077224731,
+                        "context_recall": 0.6618549227714539
+                    }
+                },
+                {
+                    "query_index": 31,
+                    "query": "What role do pre-trained embeddings from FastText and BERT play in the system's approach to propaganda detection?",
+                    "metrics": {
+                        "answer_similarity": 0.7072743773460388,
+                        "context_precision": 0.5516349077224731,
+                        "context_recall": 0.6618549227714539
+                    }
+                },
+                {
+                    "query_index": 32,
+                    "query": "How does the ensemble of classifiers (Logistic Regression, CNN, and BERT) function in the system's approach to sentence-level propaganda detection?",
+                    "metrics": {
+                        "answer_similarity": 0.6937789916992188,
+                        "context_precision": 0.5516349077224731,
+                        "context_recall": 0.6618549227714539
+                    }
+                },
+                {
+                    "query_index": 33,
+                    "query": "How does the system handle the complexity of propaganda techniques in the FLC task?",
+                    "metrics": {
+                        "answer_similarity": 0.651593029499054,
+                        "context_precision": 0.5869358777999878,
+                        "context_recall": 0.6609391570091248
+                    }
+                },
+                {
+                    "query_index": 34,
+                    "query": "How did Alex Cox's career trajectory change after the commercial failure of his film \"Walker\"?",
+                    "metrics": {
+                        "answer_similarity": 0.7009325623512268,
+                        "context_precision": 0.5824257135391235,
+                        "context_recall": 0.5100538730621338
+                    }
+                },
+                {
+                    "query_index": 35,
+                    "query": "What role did Humphrey de Bohun, 3rd Earl of Hereford, play in the opposition to King Edward I over the Confirmatio Cartarum?",
+                    "metrics": {
+                        "answer_similarity": 0.8281564116477966,
+                        "context_precision": 0.4860215187072754,
+                        "context_recall": 0.5586182475090027
+                    }
+                },
+                {
+                    "query_index": 36,
+                    "query": "What were the circumstances surrounding the death of Sir Henry de Bohun at the Battle of Bannockburn?",
+                    "metrics": {
+                        "answer_similarity": 0.7287361025810242,
+                        "context_precision": 0.4860215187072754,
+                        "context_recall": 0.5586182475090027
+                    }
+                },
+                {
+                    "query_index": 37,
+                    "query": "What is the primary mechanism discussed in the text that leads to the two-stage Kondo screening in a system with two quantum dots (QDs) coupled to a superconducting (SC) lead?",
+                    "metrics": {
+                        "answer_similarity": 0.7645049095153809,
+                        "context_precision": 0.5620704889297485,
+                        "context_recall": 0.564049243927002
+                    }
+                },
+                {
+                    "query_index": 38,
+                    "query": "What is the significance of the RKKY interaction in the context of the systems discussed in the text?",
+                    "metrics": {
+                        "answer_similarity": 0.7141293287277222,
+                        "context_precision": 0.5620704889297485,
+                        "context_recall": 0.564049243927002
+                    }
+                },
+                {
+                    "query_index": 39,
+                    "query": "What is the significance of Thomas Kennedy in the context of Scottish politics?",
+                    "metrics": {
+                        "answer_similarity": 0.6892586946487427,
+                        "context_precision": 0.46184271574020386,
+                        "context_recall": 0.5094749927520752
+                    }
+                },
+                {
+                    "query_index": 40,
+                    "query": "What is the connection between Tom Ford and the fashion industry?",
+                    "metrics": {
+                        "answer_similarity": 0.5848920941352844,
+                        "context_precision": 0.45231756567955017,
+                        "context_recall": 0.4070923924446106
+                    }
+                },
+                {
+                    "query_index": 41,
+                    "query": "How does the proposed method handle higher-order poles and their corresponding coefficients in nonlinear systems?",
+                    "metrics": {
+                        "answer_similarity": 0.7992479801177979,
+                        "context_precision": 0.5581536889076233,
+                        "context_recall": 0.6193161606788635
+                    }
+                },
+                {
+                    "query_index": 42,
+                    "query": "How does the proposed method compare to the fourth-order Runge-Kutta method in terms of computational efficiency?",
+                    "metrics": {
+                        "answer_similarity": 0.6041582822799683,
+                        "context_precision": 0.5581536889076233,
+                        "context_recall": 0.6193161606788635
+                    }
+                },
+                {
+                    "query_index": 43,
+                    "query": "Can the proposed method be applied to systems with unknown equations of motion?",
+                    "metrics": {
+                        "answer_similarity": 0.6204313039779663,
+                        "context_precision": 0.5581536889076233,
+                        "context_recall": 0.6193161606788635
+                    }
+                },
+                {
+                    "query_index": 44,
+                    "query": "What are the key components of the nonlinear response according to the proposed method?",
+                    "metrics": {
+                        "answer_similarity": 0.6516897678375244,
+                        "context_precision": 0.5581536889076233,
+                        "context_recall": 0.6193161606788635
+                    }
+                },
+                {
+                    "query_index": 45,
+                    "query": "What is the innovation in \"Transport of chitosan-DNA nanoparticles in human intestinal M-cell model versus normal intestinal enterocytes\" regarding gene delivery?",
+                    "metrics": {
+                        "answer_similarity": 0.7954913377761841,
+                        "context_precision": 0.5616357326507568,
+                        "context_recall": 0.7807707786560059
+                    }
+                },
+                {
+                    "query_index": 46,
+                    "query": "In the publication \"Dual-Sensitive Micellar Nanoparticles Regulate DNA Unpacking and Enhance Gene-Delivery Efficiency,\" what dual sensitivity is being referred to?",
+                    "metrics": {
+                        "answer_similarity": 0.7708535194396973,
+                        "context_precision": 0.5616357326507568,
+                        "context_recall": 0.7807707786560059
+                    }
+                },
+                {
+                    "query_index": 47,
+                    "query": "What is the historical context of the area around Koh Sotin District in Cambodia?",
+                    "metrics": {
+                        "answer_similarity": 0.8013786673545837,
+                        "context_precision": 0.49434566497802734,
+                        "context_recall": 0.47286301851272583
+                    }
+                },
+                {
+                    "query_index": 48,
+                    "query": "What is the demographic makeup of Pulaski High School in Wisconsin?",
+                    "metrics": {
+                        "answer_similarity": 0.7848076820373535,
+                        "context_precision": 0.467898964881897,
+                        "context_recall": 0.44954589009284973
+                    }
+                },
+                {
+                    "query_index": 49,
+                    "query": "What is the programming focus of CIBX-FM in Fredericton, New Brunswick, Canada?",
+                    "metrics": {
+                        "answer_similarity": 0.6932935118675232,
+                        "context_precision": 0.506461501121521,
+                        "context_recall": 0.4756873846054077
+                    }
+                },
+                {
+                    "query_index": 50,
+                    "query": "What role does Jomo Kenyatta play in the narrative of \"Weep Not, Child,\" and how does his character contribute to the novel's themes?",
+                    "metrics": {
+                        "answer_similarity": 0.7437230348587036,
+                        "context_precision": 0.492050439119339,
+                        "context_recall": 0.6882134675979614
+                    }
+                },
+                {
+                    "query_index": 51,
+                    "query": "What are the key findings from the regression analysis regarding the types of questions that benefit from pre-training with cloze questions?",
+                    "metrics": {
+                        "answer_similarity": 0.7473098039627075,
+                        "context_precision": 0.5688605308532715,
+                        "context_recall": 0.6445132493972778
+                    }
+                },
+                {
+                    "query_index": 52,
+                    "query": "What role does fine-tuning play in the overall performance of the proposed QA system?",
+                    "metrics": {
+                        "answer_similarity": 0.7240517139434814,
+                        "context_precision": 0.5688605308532715,
+                        "context_recall": 0.6445132493972778
+                    }
+                },
+                {
+                    "query_index": 53,
+                    "query": "What were the key contributions of Sebastian Cabot to the exploration of the New World?",
+                    "metrics": {
+                        "answer_similarity": 0.6401391625404358,
+                        "context_precision": 0.4754144847393036,
+                        "context_recall": 0.45759156346321106
+                    }
+                },
+                {
+                    "query_index": 54,
+                    "query": "How did Guilherme Marchi's consistency and dedication to bull riding contribute to his success in the sport?",
+                    "metrics": {
+                        "answer_similarity": 0.5867149829864502,
+                        "context_precision": 0.5184684991836548,
+                        "context_recall": 0.5145127773284912
+                    }
+                },
+                {
+                    "query_index": 55,
+                    "query": "How did the Black Death impact the social and economic structures of Europe?",
+                    "metrics": {
+                        "answer_similarity": 0.8255904316902161,
+                        "context_precision": 0.474860817193985,
+                        "context_recall": 0.5162433385848999
+                    }
+                },
+                {
+                    "query_index": 56,
+                    "query": "What were the key differences in the roles and responsibilities of Archibald Acheson, 4th Earl of Gosford, compared to his predecessors?",
+                    "metrics": {
+                        "answer_similarity": 0.6365972757339478,
+                        "context_precision": 0.4899265170097351,
+                        "context_recall": 0.5509485006332397
+                    }
+                },
+                {
+                    "query_index": 57,
+                    "query": "What is the economic significance of the Bluegrass Commerce Park in Jeffersontown, Kentucky?",
+                    "metrics": {
+                        "answer_similarity": 0.8233896493911743,
+                        "context_precision": 0.49485883116722107,
+                        "context_recall": 0.5796448588371277
+                    }
+                },
+                {
+                    "query_index": 58,
+                    "query": "How did the invention of the bag-in-box system revolutionize the packaging industry?",
+                    "metrics": {
+                        "answer_similarity": 0.6321148872375488,
+                        "context_precision": 0.5674356818199158,
+                        "context_recall": 0.5283089876174927
+                    }
+                },
+                {
+                    "query_index": 59,
+                    "query": "What is the role of the bag-in-box system in the dispensing of sulfuric acid for lead-acid batteries?",
+                    "metrics": {
+                        "answer_similarity": 0.7712955474853516,
+                        "context_precision": 0.4487605392932892,
+                        "context_recall": 0.4117606580257416
+                    }
+                },
+                {
+                    "query_index": 60,
+                    "query": "How are regional plans prepared and finalized under the Act?",
+                    "metrics": {
+                        "answer_similarity": 0.8004522919654846,
+                        "context_precision": 0.5929723978042603,
+                        "context_recall": 0.6943351626396179
+                    }
+                },
+                {
+                    "query_index": 61,
+                    "query": "What is the role of the Town and Country Development Authority established under the Act?",
+                    "metrics": {
+                        "answer_similarity": 0.7754780054092407,
+                        "context_precision": 0.5929723978042603,
+                        "context_recall": 0.6943351626396179
+                    }
+                },
+                {
+                    "query_index": 62,
+                    "query": "What was Gino Bartali's contribution to aiding Jews during World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.7556489706039429,
+                        "context_precision": 0.5095250010490417,
+                        "context_recall": 0.501697838306427
+                    }
+                },
+                {
+                    "query_index": 63,
+                    "query": "What was the significance of Tiberius Coruncanius in the development of Roman law?",
+                    "metrics": {
+                        "answer_similarity": 0.6379294395446777,
+                        "context_precision": 0.48141634464263916,
+                        "context_recall": 0.4398159384727478
+                    }
+                },
+                {
+                    "query_index": 64,
+                    "query": "What were the circumstances surrounding the disappearance of Captain Mansell Richard James after World War I?",
+                    "metrics": {
+                        "answer_similarity": 0.6462894678115845,
+                        "context_precision": 0.4794654846191406,
+                        "context_recall": 0.4665452539920807
+                    }
+                },
+                {
+                    "query_index": 65,
+                    "query": "What is a Pyrrhic victory, and can you provide an example from history?",
+                    "metrics": {
+                        "answer_similarity": 0.8204759955406189,
+                        "context_precision": 0.47854435443878174,
+                        "context_recall": 0.4573141634464264
+                    }
+                },
+                {
+                    "query_index": 66,
+                    "query": "What was the outcome of the Battle of María during the Peninsular War?",
+                    "metrics": {
+                        "answer_similarity": 0.6798016428947449,
+                        "context_precision": 0.4822421669960022,
+                        "context_recall": 0.46866244077682495
+                    }
+                },
+                {
+                    "query_index": 67,
+                    "query": "What is the origin of the name \"Cropper\" in Cropper, Kentucky?",
+                    "metrics": {
+                        "answer_similarity": 0.7437242269515991,
+                        "context_precision": 0.6530038714408875,
+                        "context_recall": 0.5446741580963135
+                    }
+                },
+                {
+                    "query_index": 68,
+                    "query": "How did Lesley Selander's extensive experience as an assistant director contribute to his prolific career in directing Westerns and adventure movies?",
+                    "metrics": {
+                        "answer_similarity": 0.5458577871322632,
+                        "context_precision": 0.5062453150749207,
+                        "context_recall": 0.4852701723575592
+                    }
+                },
+                {
+                    "query_index": 69,
+                    "query": "What historical event does the film \"Folgore Division\" depict, and how is it significant in the context of World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.725307822227478,
+                        "context_precision": 0.45240354537963867,
+                        "context_recall": 0.49702808260917664
+                    }
+                },
+                {
+                    "query_index": 70,
+                    "query": "What are the implications of the Eastern Division in various sports leagues and military contexts?",
+                    "metrics": {
+                        "answer_similarity": 0.7094441056251526,
+                        "context_precision": 0.4635503590106964,
+                        "context_recall": 0.4862600564956665
+                    }
+                },
+                {
+                    "query_index": 71,
+                    "query": "What challenges did Lieutenant General Sir Dudley Russell face during World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.6761289834976196,
+                        "context_precision": 0.4579189419746399,
+                        "context_recall": 0.45494380593299866
+                    }
+                },
+                {
+                    "query_index": 72,
+                    "query": "What role did Juan de Courten play in the Spanish military during the 18th century?",
+                    "metrics": {
+                        "answer_similarity": 0.5969581604003906,
+                        "context_precision": 0.5007848739624023,
+                        "context_recall": 0.5169106721878052
+                    }
+                },
+                {
+                    "query_index": 73,
+                    "query": "How has Maximiliano Serrano's career evolved in Argentine professional football?",
+                    "metrics": {
+                        "answer_similarity": 0.6802186965942383,
+                        "context_precision": 0.6262774467468262,
+                        "context_recall": 0.4897395074367523
+                    }
+                },
+                {
+                    "query_index": 74,
+                    "query": "Why did Biltmore Records go out of business, and which artists' recordings did they rerelease?",
+                    "metrics": {
+                        "answer_similarity": 0.6136454343795776,
+                        "context_precision": 0.4944521486759186,
+                        "context_recall": 0.5039564371109009
+                    }
+                },
+                {
+                    "query_index": 75,
+                    "query": "What is the mission of Equity Music Group, and which artists were signed to the label?",
+                    "metrics": {
+                        "answer_similarity": 0.6740338206291199,
+                        "context_precision": 0.4944521486759186,
+                        "context_recall": 0.5039564371109009
+                    }
+                },
+                {
+                    "query_index": 76,
+                    "query": "What is the primary task addressed in the scientific article?",
+                    "metrics": {
+                        "answer_similarity": 0.5434370040893555,
+                        "context_precision": 0.6069781184196472,
+                        "context_recall": 0.6056253910064697
+                    }
+                },
+                {
+                    "query_index": 77,
+                    "query": "How does the gated orthogonalization mechanism contribute to the model's performance?",
+                    "metrics": {
+                        "answer_similarity": 0.722412109375,
+                        "context_precision": 0.573760449886322,
+                        "context_recall": 0.6066132187843323
+                    }
+                },
+                {
+                    "query_index": 78,
+                    "query": "How does the model perform on multilingual datasets?",
+                    "metrics": {
+                        "answer_similarity": 0.5945321321487427,
+                        "context_precision": 0.573760449886322,
+                        "context_recall": 0.6066132187843323
+                    }
+                },
+                {
+                    "query_index": 79,
+                    "query": "What is the significance of the film \"Group Portrait with a Lady\" in the context of German-French cinema?",
+                    "metrics": {
+                        "answer_similarity": 0.6943298578262329,
+                        "context_precision": 0.4780941605567932,
+                        "context_recall": 0.49493446946144104
+                    }
+                },
+                {
+                    "query_index": 80,
+                    "query": "What historical context led to the formation of the Yugoslav Olympic Committee and its evolution over time?",
+                    "metrics": {
+                        "answer_similarity": 0.7361446619033813,
+                        "context_precision": 0.4325094521045685,
+                        "context_recall": 0.3967290222644806
+                    }
+                },
+                {
+                    "query_index": 81,
+                    "query": "What is the primary focus of NPO 1 Extra's programming?",
+                    "metrics": {
+                        "answer_similarity": 0.6443926095962524,
+                        "context_precision": 0.49404922127723694,
+                        "context_recall": 0.43265724182128906
+                    }
+                },
+                {
+                    "query_index": 82,
+                    "query": "What were some of the significant achievements of the horse Charisma?",
+                    "metrics": {
+                        "answer_similarity": 0.6268465518951416,
+                        "context_precision": 0.5114873647689819,
+                        "context_recall": 0.5006759762763977
+                    }
+                },
+                {
+                    "query_index": 83,
+                    "query": "What role did John Ranelagh play in the establishment of Channel 4 in the UK?",
+                    "metrics": {
+                        "answer_similarity": 0.6747163534164429,
+                        "context_precision": 0.5079013705253601,
+                        "context_recall": 0.49915120005607605
+                    }
+                },
+                {
+                    "query_index": 84,
+                    "query": "How does the adsorption site affect the state of indeno[1,2-a]fluorene (5)?",
+                    "metrics": {
+                        "answer_similarity": 0.7335510849952698,
+                        "context_precision": 0.5238942503929138,
+                        "context_recall": 0.5546532869338989
+                    }
+                },
+                {
+                    "query_index": 85,
+                    "query": "How did Ashanti's second album, \"Chapter II,\" perform commercially?",
+                    "metrics": {
+                        "answer_similarity": 0.6280317306518555,
+                        "context_precision": 0.5438893437385559,
+                        "context_recall": 0.5365725159645081
+                    }
+                },
+                {
+                    "query_index": 86,
+                    "query": "What are the key challenges addressed by the proposed human-AI loop approach in the context of event detection?",
+                    "metrics": {
+                        "answer_similarity": 0.8057515621185303,
+                        "context_precision": 0.5745120644569397,
+                        "context_recall": 0.6461012959480286
+                    }
+                },
+                {
+                    "query_index": 87,
+                    "query": "How does the unified probabilistic model contribute to the effectiveness of the human-AI loop approach?",
+                    "metrics": {
+                        "answer_similarity": 0.697130024433136,
+                        "context_precision": 0.6112338304519653,
+                        "context_recall": 0.6442374587059021
+                    }
+                },
+                {
+                    "query_index": 88,
+                    "query": "What is the significance of the human-AI loop approach in the context of complex event detection tasks, such as using deep neural networks?",
+                    "metrics": {
+                        "answer_similarity": 0.7044083476066589,
+                        "context_precision": 0.5745120644569397,
+                        "context_recall": 0.6461012959480286
+                    }
+                },
+                {
+                    "query_index": 89,
+                    "query": "Who was Admiral Sir Guy Reginald Archer Gaunt and what were his notable achievements?",
+                    "metrics": {
+                        "answer_similarity": 0.7572901248931885,
+                        "context_precision": 0.5283517837524414,
+                        "context_recall": 0.5062434673309326
+                    }
+                },
+                {
+                    "query_index": 90,
+                    "query": "What impact did Marie of Brabant, Countess of Savoy, have on the cultural and political landscape of Savoy?",
+                    "metrics": {
+                        "answer_similarity": 0.65704345703125,
+                        "context_precision": 0.4775078296661377,
+                        "context_recall": 0.5449579358100891
+                    }
+                },
+                {
+                    "query_index": 91,
+                    "query": "How do the Friends and EmotionPush datasets differ in terms of their characteristics?",
+                    "metrics": {
+                        "answer_similarity": 0.82565838098526,
+                        "context_precision": 0.5749603509902954,
+                        "context_recall": 0.6427468657493591
+                    }
+                },
+                {
+                    "query_index": 92,
+                    "query": "How did the Goodies television series utilize innovative techniques in its production?",
+                    "metrics": {
+                        "answer_similarity": 0.6005978584289551,
+                        "context_precision": 0.5423213243484497,
+                        "context_recall": 0.4839082658290863
+                    }
+                },
+                {
+                    "query_index": 93,
+                    "query": "What is the primary goal of the study discussed in the article?",
+                    "metrics": {
+                        "answer_similarity": 0.47329920530319214,
+                        "context_precision": 0.5968608260154724,
+                        "context_recall": 0.6095587015151978
+                    }
+                },
+                {
+                    "query_index": 94,
+                    "query": "How does the proposed method perform in standard word-similarity and word-analogy tests compared to other methods?",
+                    "metrics": {
+                        "answer_similarity": 0.6155034303665161,
+                        "context_precision": 0.5680512189865112,
+                        "context_recall": 0.6105710864067078
+                    }
+                },
+                {
+                    "query_index": 95,
+                    "query": "What is the primary reason Miranda Hope decides to stay in Paris with Madame de Maisonrouge?",
+                    "metrics": {
+                        "answer_similarity": 0.665102481842041,
+                        "context_precision": 0.5426743626594543,
+                        "context_recall": 0.573584794998169
+                    }
+                },
+                {
+                    "query_index": 96,
+                    "query": "How does Miss Vane describe the position of woman in England?",
+                    "metrics": {
+                        "answer_similarity": 0.7063690423965454,
+                        "context_precision": 0.5354980826377869,
+                        "context_recall": 0.5684781670570374
+                    }
+                },
+                {
+                    "query_index": 97,
+                    "query": "How does Miss Vane's view of the aristocracy differ from Miranda Hope's?",
+                    "metrics": {
+                        "answer_similarity": 0.6341722011566162,
+                        "context_precision": 0.5354980826377869,
+                        "context_recall": 0.5684781670570374
+                    }
+                },
+                {
+                    "query_index": 98,
+                    "query": "How did the concept of British subjecthood develop historically?",
+                    "metrics": {
+                        "answer_similarity": 0.7136877775192261,
+                        "context_precision": 0.4803362786769867,
+                        "context_recall": 0.5208321809768677
+                    }
+                },
+                {
+                    "query_index": 99,
+                    "query": "What impact did the British Nationality and Status of Aliens Act 1914 have on British subject status?",
+                    "metrics": {
+                        "answer_similarity": 0.8202757835388184,
+                        "context_precision": 0.4803362786769867,
+                        "context_recall": 0.5208321809768677
+                    }
+                },
+                {
+                    "query_index": 100,
+                    "query": "What is the etymology of the name Salamá, and what historical events shaped its development?",
+                    "metrics": {
+                        "answer_similarity": 0.6006929278373718,
+                        "context_precision": 0.4744497537612915,
+                        "context_recall": 0.4687453508377075
+                    }
+                },
+                {
+                    "query_index": 101,
+                    "query": "What is the significance of the Sanjiang Church in Wenzhou, China?",
+                    "metrics": {
+                        "answer_similarity": 0.7410988807678223,
+                        "context_precision": 0.4633425176143646,
+                        "context_recall": 0.4605556130409241
+                    }
+                },
+                {
+                    "query_index": 102,
+                    "query": "What was the significance of the Arms Crisis in Haughey's political career?",
+                    "metrics": {
+                        "answer_similarity": 0.7495689392089844,
+                        "context_precision": 0.5185010433197021,
+                        "context_recall": 0.5303972363471985
+                    }
+                },
+                {
+                    "query_index": 103,
+                    "query": "What was the outcome of the Arms Trial involving Charles Haughey and Neil Blaney?",
+                    "metrics": {
+                        "answer_similarity": 0.68295818567276,
+                        "context_precision": 0.5103078484535217,
+                        "context_recall": 0.5287278294563293
+                    }
+                },
+                {
+                    "query_index": 104,
+                    "query": "How has the Southern California Edison (SCE) adapted to the deregulation of California's electricity market?",
+                    "metrics": {
+                        "answer_similarity": 0.5773298740386963,
+                        "context_precision": 0.49866625666618347,
+                        "context_recall": 0.4321773052215576
+                    }
+                },
+                {
+                    "query_index": 105,
+                    "query": "What is the significance of the Southern Maryland Electric Cooperative (SMECO) in the region's energy landscape?",
+                    "metrics": {
+                        "answer_similarity": 0.7426086664199829,
+                        "context_precision": 0.5510988831520081,
+                        "context_recall": 0.4869062304496765
+                    }
+                },
+                {
+                    "query_index": 106,
+                    "query": "How did Frederick Henry contribute to the arts and culture during his reign as Margrave of Brandenburg-Schwedt?",
+                    "metrics": {
+                        "answer_similarity": 0.6530283093452454,
+                        "context_precision": 0.5033375024795532,
+                        "context_recall": 0.5733072757720947
+                    }
+                },
+                {
+                    "query_index": 107,
+                    "query": "What role did mathematics and philosophy play in the life of Frederick Henry's daughter, Frederike, and how was this influenced by Leonhard Euler?",
+                    "metrics": {
+                        "answer_similarity": 0.6761605143547058,
+                        "context_precision": 0.5033375024795532,
+                        "context_recall": 0.5733072757720947
+                    }
+                },
+                {
+                    "query_index": 108,
+                    "query": "What is the primary objective of the study described in the article?",
+                    "metrics": {
+                        "answer_similarity": 0.5295339822769165,
+                        "context_precision": 0.6146595478057861,
+                        "context_recall": 0.6320375800132751
+                    }
+                },
+                {
+                    "query_index": 109,
+                    "query": "What are the four main contributions of the paper?",
+                    "metrics": {
+                        "answer_similarity": 0.7378067970275879,
+                        "context_precision": 0.587212085723877,
+                        "context_recall": 0.6345013976097107
+                    }
+                },
+                {
+                    "query_index": 110,
+                    "query": "How does the study qualitatively analyze the language of different industries?",
+                    "metrics": {
+                        "answer_similarity": 0.5870047807693481,
+                        "context_precision": 0.5680624842643738,
+                        "context_recall": 0.6320375204086304
+                    }
+                },
+                {
+                    "query_index": 111,
+                    "query": "What is the outcome of the walling up of the closet?",
+                    "metrics": {
+                        "answer_similarity": 0.5825550556182861,
+                        "context_precision": 0.5099043846130371,
+                        "context_recall": 0.5571228861808777
+                    }
+                },
+                {
+                    "query_index": 112,
+                    "query": "How does the story reflect themes of trust and betrayal?",
+                    "metrics": {
+                        "answer_similarity": 0.743018388748169,
+                        "context_precision": 0.4890563488006592,
+                        "context_recall": 0.5128766298294067
+                    }
+                },
+                {
+                    "query_index": 113,
+                    "query": "What is the role of Rosalie in the story?",
+                    "metrics": {
+                        "answer_similarity": 0.6289255619049072,
+                        "context_precision": 0.4849899113178253,
+                        "context_recall": 0.4990261197090149
+                    }
+                },
+                {
+                    "query_index": 114,
+                    "query": "What themes are explored in the Indian Oriya film \"Indradhanura Chhai\"?",
+                    "metrics": {
+                        "answer_similarity": 0.7022475004196167,
+                        "context_precision": 0.47456076741218567,
+                        "context_recall": 0.5272287726402283
+                    }
+                },
+                {
+                    "query_index": 115,
+                    "query": "How is the Turkic deity Kayra related to the concept of the \"Black King\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6334381103515625,
+                        "context_precision": 0.47089892625808716,
+                        "context_recall": 0.5225517153739929
+                    }
+                },
+                {
+                    "query_index": 116,
+                    "query": "How does the study address the potential conflict of interest due to funding from Ajinomoto Co., Inc.?",
+                    "metrics": {
+                        "answer_similarity": 0.47669774293899536,
+                        "context_precision": 0.4887668788433075,
+                        "context_recall": 0.48189041018486023
+                    }
+                },
+                {
+                    "query_index": 117,
+                    "query": "How do cells respond to essential AA deprivation according to the study?",
+                    "metrics": {
+                        "answer_similarity": 0.6886979937553406,
+                        "context_precision": 0.5285897850990295,
+                        "context_recall": 0.575380802154541
+                    }
+                },
+                {
+                    "query_index": 118,
+                    "query": "How did George VI's role and public perception change during World War II?",
+                    "metrics": {
+                        "answer_similarity": 0.6223264336585999,
+                        "context_precision": 0.5157713294029236,
+                        "context_recall": 0.5169560313224792
+                    }
+                },
+                {
+                    "query_index": 119,
+                    "query": "How did the relationship between King George VI and Lionel Logue develop in the film \"The King's Speech\"?",
+                    "metrics": {
+                        "answer_similarity": 0.6895080208778381,
+                        "context_precision": 0.5184435844421387,
+                        "context_recall": 0.5096355080604553
+                    }
+                },
+                {
+                    "query_index": 120,
+                    "query": "What is the significance of Gold Hill, North Carolina in the context of gold mining history?",
+                    "metrics": {
+                        "answer_similarity": 0.7814262509346008,
+                        "context_precision": 0.5971041321754456,
+                        "context_recall": 0.4918941855430603
+                    }
+                },
+                {
+                    "query_index": 121,
+                    "query": "What is the structure of the state government in Nigeria, and how does it relate to the federal government?",
+                    "metrics": {
+                        "answer_similarity": 0.782035231590271,
+                        "context_precision": 0.4846036732196808,
+                        "context_recall": 0.44444558024406433
+                    }
+                },
+                {
+                    "query_index": 122,
+                    "query": "What are the main features of Thirukkanur, Puducherry?",
+                    "metrics": {
+                        "answer_similarity": 0.6742637157440186,
+                        "context_precision": 0.4735729694366455,
+                        "context_recall": 0.4569492042064667
+                    }
+                },
+                {
+                    "query_index": 123,
+                    "query": "How do communications satellites facilitate global communication?",
+                    "metrics": {
+                        "answer_similarity": 0.7538843154907227,
+                        "context_precision": 0.5381320118904114,
+                        "context_recall": 0.5128788948059082
+                    }
+                },
+                {
+                    "query_index": 124,
+                    "query": "What was the significance of ATS-6 in the history of satellite technology?",
+                    "metrics": {
+                        "answer_similarity": 0.653123140335083,
+                        "context_precision": 0.5323230624198914,
+                        "context_recall": 0.5090035200119019
+                    }
+                },
+                {
+                    "query_index": 125,
+                    "query": "What is the impact of increasing the depth of the denoiser on the effectiveness of error mitigation?",
+                    "metrics": {
+                        "answer_similarity": 0.7487797737121582,
+                        "context_precision": 0.5331838130950928,
+                        "context_recall": 0.5967936515808105
+                    }
+                },
+                {
+                    "query_index": 126,
+                    "query": "How is the sampling overhead related to the sign problem in probabilistic error cancellation?",
+                    "metrics": {
+                        "answer_similarity": 0.8277811408042908,
+                        "context_precision": 0.5331838130950928,
+                        "context_recall": 0.5967936515808105
+                    }
+                },
+                {
+                    "query_index": 127,
+                    "query": "What are the limitations of the optimization procedure for the denoiser?",
+                    "metrics": {
+                        "answer_similarity": 0.8319945335388184,
+                        "context_precision": 0.5331838726997375,
+                        "context_recall": 0.5967936515808105
+                    }
+                },
+                {
+                    "query_index": 128,
+                    "query": "How did Yusuf Islam's (Cat Stevens) religious conversion affect his music career?",
+                    "metrics": {
+                        "answer_similarity": 0.5868732929229736,
+                        "context_precision": 0.5069552659988403,
+                        "context_recall": 0.45940902829170227
+                    }
+                },
+                {
+                    "query_index": 129,
+                    "query": "What is the significance of Jolyon James's 'Robot Song' and his contributions to the Arena Theatre Company?",
+                    "metrics": {
+                        "answer_similarity": 0.7643462419509888,
+                        "context_precision": 0.48563167452812195,
+                        "context_recall": 0.4853055477142334
+                    }
+                }
+            ]
+        }
+    }
+}

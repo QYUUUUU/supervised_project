@@ -1,0 +1,127 @@
+# Local Evaluation Pipeline (local_eval.py)
+
+Complete evaluation framework for HiRAG systems with EM/F1 scoring and LLM-based judging.
+
+## Features
+
+- **Run HiRAG inference** on multiple graphs with custom clustering/prompts
+- **Compute EM/F1 metrics** against ground truth
+- **Pairwise LLM judging**: Compare all pairs of systems using OpenAI-compatible LLM
+- **System vs Ground Truth**: Compare one baseline system against ground truth answers using LLM
+- **Flexible config**: JSON-based configuration for managing multiple graph working directories
+
+## Setup
+
+1. Create a `graphs_config.json` listing your graphs:
+```json
+{
+  "working_dirs": [
+    {"path": "/path/to/working_dir_1", "name": "basic_hirag"},
+    {"path": "/path/to/working_dir_2", "name": "variant_clustering_1"},
+    {"path": "/path/to/working_dir_3", "name": "variant_clustering_2"},
+    {"path": "/path/to/working_dir_4", "name": "variant_prompt_1"},
+    {"path": "/path/to/working_dir_5", "name": "variant_prompt_2"}
+  ],
+  "gt_judge_system": "basic_hirag"
+}
+```
+
+## Usage
+
+### Step 1: Run Inference on All Graphs
+
+```bash
+python HiRAG/eval/local_eval.py \
+  --query_file eval/datasets/legal/mix.jsonl \
+  --graphs_config graphs_config.json \
+  --output_dir ./eval_local_out \
+  --max_queries 100 \
+  --run_hirag \
+  --hirag_mode hi
+```
+
+This will:
+- Load all 5 graphs from `graphs_config.json`
+- Run HiRAG `query()` on each graph for all mix dataset queries
+- Save results as `{name}_result.jsonl` in `--output_dir`
+- Compute EM/F1 metrics for each system
+
+### Step 2: Pairwise LLM Judging (All Pairs)
+
+Run the same command again (results are already saved):
+
+```bash
+python HiRAG/eval/local_eval.py \
+  --query_file eval/datasets/legal/mix.jsonl \
+  --graphs_config graphs_config.json \
+  --output_dir ./eval_local_out \
+  --max_queries 100
+```
+
+Without `--run_hirag`, the script will:
+- Load existing result files from `--output_dir`
+- Run pairwise LLM judging across all systems
+- Save comparison results to `{output_dir}/judge_{sys1}_vs_{sys2}.jsonl`
+
+### Step 3: System vs Ground Truth LLM Judging
+
+The script automatically runs this if `"gt_judge_system"` is specified in `graphs_config.json`:
+- Compares answers from the baseline system (`basic_hirag`) against ground truth
+- Saves to `{output_dir}/judge_{gt_judge_system}_vs_ground.jsonl`
+
+## Output Files
+
+Each evaluation produces:
+
+1. **Inference Results**: `{output_dir}/{system_name}_result.jsonl`
+   - One line per query: `{"query": "...", "answer": "..."}`
+
+2. **Ground Truth Metrics**: Printed to console
+   - EM (Exact Match): Normalized text comparison
+   - F1: Token-level overlap using tiktoken
+
+3. **Pairwise Judge**: `{output_dir}/judge_{sys1}_vs_{sys2}.jsonl`
+   - Evaluation: Comprehensiveness, Diversity, Empowerment
+   - Winner for each criterion + overall winner
+
+4. **System vs Ground Truth**: `{output_dir}/judge_{system}_vs_ground.jsonl`
+   - Same evaluation as pairwise but comparing to ground truth
+
+## Configuration Reference
+
+### graphs_config.json
+
+```json
+{
+  "working_dirs": [
+    {"path": "...", "name": "..."},  // Path to HiRAG working_dir
+    "path/to/dir"                    // Or just a string path (auto-named)
+  ],
+  "gt_judge_system": "basic_hirag"   // (Optional) System to compare vs ground truth
+}
+```
+
+### HiRAG/config.yaml
+
+```yaml
+openai:
+  base_url: "http://localhost:8000/v1"
+  api_key: "sk-xxx"
+  model: "your-model"
+```
+
+## Key Parameters
+
+- `--query_file`: Path to mix.jsonl with "input" and "answer"/"true_answer"
+- `--graphs_config`: JSON config with working directories
+- `--output_dir`: Where to save results and judges
+- `--max_queries`: Limit evaluation to N queries (default: 100)
+- `--run_hirag`: Run inference (omit to use cached results)
+- `--hirag_mode`: Query mode, typically "hi" for hierarchical
+
+## Notes
+
+- All 5 graphs use hierarchical mode only (mode="hi")
+- Ground truth field in queries should be "answer" or "true_answer"
+- LLM judging uses three criteria: Comprehensiveness, Diversity, Empowerment
+- Results are saved per-system for easy reproducibility

@@ -1,0 +1,25 @@
+{
+  "working_dirs": [
+    {
+      "path": "/datasets/mix/work_dir_hf_quantized_default_leiden",
+      "name": "default_hirag"
+    },
+    {
+      "path": "/datasets/mix/work_dir_hf_quantized_k_LLM_means",
+      "name": "pyramid_kllm_means"
+    },
+    {
+      "path": "/datasets/mix/work_dir_hf_quantized_k_LLM_means_leiden",
+      "name": "leiden_kllm_means"
+    },
+    {
+      "path": "/datasets/mix/work_dir_hf_quantized_k_NLP_means",
+      "name": "pyramid_knlp_means"
+    },
+    {
+      "path": "/datasets/mix/work_dir_hf_quantized_k_NLP_means_leiden",
+      "name": "leiden_knlp_means"
+    },
+  ],
+  "gt_judge_system": "basic_hirag"
+}
